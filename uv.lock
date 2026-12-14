@@ -28,7 +28,7 @@ wheels = [
 
 [[package]]
 name = "airllm"
-version = "4.0.0"
+version = "4.0.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "accelerate" },
@@ -41,9 +41,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "transformers" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e2/16/eaa31d2e27d2212e9ef29f06b732e5d965beba9ce7d322422c3be461ad23/airllm-4.0.0.tar.gz", hash = "sha256:908d13e6254f65d02db4c78f18310a36831f2c1ca09d515679942ae7571539b4", size = 77325, upload-time = "2026-09-05T16:00:16.468Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/22/ff6ea75eeedf646935e418d5d2d33c441f2377b71ec6d0c69fcf307c468a/airllm-4.0.1.tar.gz", hash = "sha256:e2205483cf738876f3d375486328eb7f376e0c768a1378cf3971d8e8aa2b103f", size = 85129, upload-time = "2026-11-23T17:15:30.141Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6f/11/b64bd345075adad6e26cbeec8258cdbcd90b619867488a5f39ea1b6727f1/airllm-4.0.0-py3-none-any.whl", hash = "sha256:155e7c286acbfb5f82a358970d980efcefff1e3fcd8a4ebf3c5850137a31d841", size = 83338, upload-time = "2026-09-05T16:00:15.208Z" },
+    { url = "https://files.pythonhosted.org/packages/45/bd/4fa1821def6820a49c291c001302f6fcb277ff0cce594a68ade7b5fcd9ec/airllm-4.0.1-py3-none-any.whl", hash = "sha256:a7027d5e77cf473bbfd825d2489eb8d888bcccf132633cbf2ddcf9362896ab41", size = 92321, upload-time = "2026-11-23T17:15:28.736Z" },
 ]
 
 [[package]]
