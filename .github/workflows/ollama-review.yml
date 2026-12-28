@@ -30,7 +30,7 @@ jobs:
       # The action reads the diff through the GitHub API and never touches the
       # working tree, so there is no checkout: the repository is not downloaded
       # on every push.
-      - uses: mlk/ollama-review-action@637b8047b5f317fe1576941dc98ee5475414c5f7 # v1
+      - uses: mlk/ollama-review-action@e16709c7921a1335b2dfdee293ac68308dc26b76 # v1
         with:
           model: glm-5.3
           # The conventions of the repository are read from the base commit, so
